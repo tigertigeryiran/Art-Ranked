@@ -8011,13 +8011,19 @@
     "artworkId": "6a4b44d85c7cd75eb8c00ed8",
     "author": "karl",
     "category": "old",
-    "elo": 1216,
-    "voteCount": 2,
+    "elo": 1208,
+    "voteCount": 3,
     "recentResults": [
       1,
-      1
+      1,
+      0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "color theory, palette harmony, and lighting atmosphere",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "overall visual impact and emotional resonance",
@@ -9319,13 +9325,19 @@
     "artworkId": "6a4b3e6a5c7cd75eb8a241f4",
     "author": "karl",
     "category": "old",
-    "elo": 1216,
-    "voteCount": 2,
+    "elo": 1224,
+    "voteCount": 3,
     "recentResults": [
+      1,
       1,
       1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "color theory, palette harmony, and lighting atmosphere",
+        "reason": "The artwork showcases a balanced color palette, using blue and red to enhance the overall atmosphere and contrast."
+      },
       {
         "by": "ai",
         "criteria": "overall visual impact and emotional resonance",
