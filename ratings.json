@@ -8079,13 +8079,19 @@
     "artworkId": "6a8459835c7cd75eb875a940",
     "author": "karl",
     "category": "old",
-    "elo": 1184,
-    "voteCount": 2,
+    "elo": 1192,
+    "voteCount": 3,
     "recentResults": [
       0,
-      0
+      0,
+      1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "overall visual impact and emotional resonance",
+        "reason": "The artwork's light, color palette and expressive style create a sense of calm and gentle emotion."
+      },
       {
         "by": "ai",
         "criteria": "composition, framing, and focal point clarity",
@@ -8607,13 +8613,19 @@
     "artworkId": "6a4b3e675c7cd75eb8a23155",
     "author": "karl",
     "category": "old",
-    "elo": 1184,
-    "voteCount": 2,
+    "elo": 1176,
+    "voteCount": 3,
     "recentResults": [
+      0,
       0,
       0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "overall visual impact and emotional resonance",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "composition, framing, and focal point clarity",
