@@ -8500,13 +8500,19 @@
     "artworkId": "6a4b3e555c7cd75eb8a1bed2",
     "author": "karl",
     "category": "old",
-    "elo": 1184,
-    "voteCount": 2,
+    "elo": 1192,
+    "voteCount": 3,
     "recentResults": [
       0,
-      0
+      0,
+      1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "anatomy, proportions, and character silhouette",
+        "reason": "The artwork's anatomical accuracy and realistic rendering of furry characters create a strong visual connection between the characters and their surroundings."
+      },
       {
         "by": "ai",
         "criteria": "composition, framing, and focal point clarity",
@@ -9017,13 +9023,19 @@
     "artworkId": "6a4b3e475c7cd75eb8a165eb",
     "author": "karl",
     "category": "old",
-    "elo": 1184,
-    "voteCount": 2,
+    "elo": 1176,
+    "voteCount": 3,
     "recentResults": [
+      0,
       0,
       0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "anatomy, proportions, and character silhouette",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "anatomy, proportions, and character silhouette",
