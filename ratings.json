@@ -8531,13 +8531,19 @@
     "artworkId": "6a4b3e7c5c7cd75eb8a2a8f7",
     "author": "karl",
     "category": "old",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1192,
+    "voteCount": 3,
     "recentResults": [
       0,
-      1
+      1,
+      0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "overall visual impact and emotional resonance",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "overall visual impact and emotional resonance",
@@ -8923,13 +8929,19 @@
     "artworkId": "6a4b3e705c7cd75eb8a25ed8",
     "author": "karl",
     "category": "old",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1208,
+    "voteCount": 3,
     "recentResults": [
       0,
+      1,
       1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "overall visual impact and emotional resonance",
+        "reason": "The artwork's emotional resonance and playful, whimsical style are highlighted by its use of bright colors, exaggerated features, and a whimsical, childlike aesthetic."
+      },
       {
         "by": "ai",
         "criteria": "linework definition, textures, and brush technique",
