@@ -9002,13 +9002,19 @@
     "artworkId": "6a4b3e5c5c7cd75eb8a1ff88",
     "author": "karl",
     "category": "old",
-    "elo": 1184,
-    "voteCount": 2,
+    "elo": 1176,
+    "voteCount": 3,
     "recentResults": [
+      0,
       0,
       0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "anatomy, proportions, and character silhouette",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "overall visual impact and emotional resonance",
@@ -9027,13 +9033,19 @@
     "artworkId": "6a4b3e675c7cd75eb8a22e9a",
     "author": "karl",
     "category": "old",
-    "elo": 1184,
-    "voteCount": 2,
+    "elo": 1192,
+    "voteCount": 3,
     "recentResults": [
       0,
-      0
+      0,
+      1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "anatomy, proportions, and character silhouette",
+        "reason": "The strong, simplified anatomical proportions and stark, cartoon-like character silhouette create a powerful and engaging visual."
+      },
       {
         "by": "ai",
         "criteria": "overall visual impact and emotional resonance",
