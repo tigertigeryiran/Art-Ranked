@@ -9064,13 +9064,19 @@
     "artworkId": "6a4b3e505c7cd75eb8a1a00f",
     "author": "karl",
     "category": "old",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1192,
+    "voteCount": 3,
     "recentResults": [
       1,
+      0,
       0
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "color theory, palette harmony, and lighting atmosphere",
+        "reason": null
+      },
       {
         "by": "ai",
         "criteria": "anatomy, proportions, and character silhouette",
@@ -9581,13 +9587,19 @@
     "artworkId": "6a4b3e405c7cd75eb8a14b8a",
     "author": "karl",
     "category": "old",
-    "elo": 1200,
-    "voteCount": 2,
+    "elo": 1208,
+    "voteCount": 3,
     "recentResults": [
       0,
+      1,
       1
     ],
     "lastReasons": [
+      {
+        "by": "ai",
+        "criteria": "color theory, palette harmony, and lighting atmosphere",
+        "reason": "The artwork's use of white and light gray creates a clean, minimalist aesthetic and a strong contrast between the subject and the background."
+      },
       {
         "by": "ai",
         "criteria": "anatomy, proportions, and character silhouette",
